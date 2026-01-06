@@ -1,0 +1,98 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Ads Container */
+.ads-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ads-container h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+
+/* Ad Item Styles */
+.ad-item {
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #fafafa;
+    border-radius: 8px;
+    transition: box-shadow 0.3s;
+}
+
+.ad-item:hover {
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.ad-item h2 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.ad-item p {
+    color: #666;
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.ad-item p span {
+    font-weight: bold;
+}
+
+.ad-item img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+/* Contact Details */
+.ad-item .contact-details {
+    margin-top: 15px;
+}
+
+.ad-item .contact-details p {
+    font-size: 14px;
+    color: #333;
+}
+
+.ad-item .contact-details p i {
+    margin-right: 5px;
+    color: #555;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .ads-container {
+        padding: 10px;
+    }
+
+    .ad-item img {
+        width: 100%;
+        height: auto;
+    }
+
+    header .menu li {
+        margin: 0 10px;
+    }
+
+    header .menu li a {
+        font-size: 16px;
+    }
+}

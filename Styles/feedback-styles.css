@@ -1,0 +1,71 @@
+h2{
+	
+	text-align: center; 
+	padding: 30px;
+}
+
+body{
+	background-image: url('../images/background.jpg');
+	background-size: cover;
+	background-position: center;
+}
+
+.fieldset{
+	padding:50px;
+	margin: 120px;
+	background-color: white;
+	border: 2px solid rgb(245, 245, 245);
+	border-radius: 8px;
+}
+
+.feedback{
+	font-family: "sans-serif";
+	color: rgb(54, 69, 79);
+	font-size: 14px;
+	padding: 20px
+}
+
+.form{
+	font-size: 12px;
+	margin-left: 20px;
+}
+
+.textbox1{
+	margin-top: 8px;
+	margin-left: 20px;
+	padding: 4px;
+	font-family: "Times New Roman";
+	font-size: 12px;
+	border: 1px solid rgb(220, 220, 220); 
+	width: 80%;
+	border-radius: 4px;
+}
+
+.textbox2{
+	margin-top: 8px;
+	margin-left: 20px;
+	padding: 4px;
+	font-family: "Times New Roman";
+	font-size: 12px;
+	border: 1px solid rgb(220, 220, 220); 
+	width: 80%;
+	padding-bottom: 40px;
+	border-radius: 4px;
+}
+
+.Submit-Button{
+	background-color: rgb(22, 94, 240);
+	color: white;
+	margin-left: 20px;
+	padding: 6px;
+	border-radius: 10px;
+	border: rgb(22, 94, 240);
+	cursor: pointer;
+	
+}
+
+.Submit-Button:hover {
+      background-color: rgb(40,68,84);
+    }
+
+	

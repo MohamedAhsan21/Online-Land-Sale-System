@@ -1,0 +1,87 @@
+/* Container for the form */
+.edit-ad-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Form heading */
+.edit-ad-container h1 {
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Label styles */
+.edit-ad-container label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* Input and textarea styles */
+.edit-ad-container input[type="text"],
+.edit-ad-container input[type="number"],
+.edit-ad-container select,
+.edit-ad-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+    background-color: #fafafa;
+    box-sizing: border-box;
+}
+
+/* Focused input/textarea */
+.edit-ad-container input:focus,
+.edit-ad-container select:focus,
+.edit-ad-container textarea:focus {
+    outline: none;
+    border-color: #264653;
+    background-color: #fff;
+}
+
+/* Button styles */
+.edit-ad-container button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #264653;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+.edit-ad-container button[type="submit"]:hover {
+    background-color: #ff9202;
+}
+
+/* Error message style */
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .edit-ad-container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .edit-ad-container h1 {
+        font-size: 20px;
+    }
+}

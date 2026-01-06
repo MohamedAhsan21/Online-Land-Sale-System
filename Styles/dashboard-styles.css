@@ -1,0 +1,131 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+    font-size: 36px;
+}
+
+h2 {
+    color: #444;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 28px;
+}
+
+/* Dashboard Form Styles */
+form {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    text-align: left;
+}
+
+/* Form Group Styling */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 16px;
+}
+
+/* Button Styles */
+.submit-btn,
+.delete-btn,
+.logout-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 10px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn {
+    background-color: #2a9d8f; /* Green for submit */
+}
+
+.submit-btn:hover {
+    background-color: #1f7a6b;
+}
+
+.delete-btn {
+    background-color: #d9534f; /* Red for delete */
+}
+
+.delete-btn:hover {
+    background-color: #c9302c;
+}
+
+.logout-btn {
+    background-color: #264653; /* Dark blue for logout */
+    text-align: center;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: block;
+    margin: 30px auto;
+    max-width: 200px;
+    font-weight: bold;
+}
+
+.logout-btn:hover {
+    background-color: #1f3d42;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    form {
+        padding: 15px;
+        margin: 15px;
+        width: 90%;
+    }
+
+    h1, h2 {
+        font-size: 24px;
+    }
+
+    .submit-btn, .delete-btn, .logout-btn {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+}
+
+.welcome-message {
+    text-align: center;
+    font-size: 18px;
+    margin: 20px 0;
+    font-weight: bold;
+    color: #333;
+}

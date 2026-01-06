@@ -1,0 +1,87 @@
+/* Feedback Edit Form Container */
+.edit-feedback-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.edit-feedback-container h2 {
+    text-align: center;
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.edit-feedback-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.edit-feedback-container label {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.edit-feedback-container textarea {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    resize: vertical;
+    height: 150px;
+    box-sizing: border-box;
+}
+
+.edit-feedback-container button {
+    background-color: #2a9d8f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-feedback-container button:hover {
+    background-color: #21867a;
+}
+
+/* Success/Error Messages */
+.edit-feedback-container .success-message,
+.edit-feedback-container .error-message {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.edit-feedback-container .success-message {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.edit-feedback-container .error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .edit-feedback-container {
+        padding: 20px;
+    }
+
+    .edit-feedback-container h2 {
+        font-size: 22px;
+    }
+
+    .edit-feedback-container textarea {
+        height: 120px;
+    }
+}

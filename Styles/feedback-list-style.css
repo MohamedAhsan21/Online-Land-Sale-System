@@ -1,0 +1,87 @@
+/* Feedback List Container */
+.feedback-list-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-list-container h2 {
+    text-align: center;
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.feedback-list-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.feedback-list-container li {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-list-container li p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.feedback-list-container li p strong {
+    font-size: 18px;
+    color: #264653;
+}
+
+.feedback-list-container li p small {
+    color: #777;
+    font-size: 14px;
+}
+
+.feedback-list-container li form {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.feedback-list-container li form button {
+    background-color: #2a9d8f;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.feedback-list-container li form button:hover {
+    background-color: #21867a;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .feedback-list-container {
+        padding: 15px;
+    }
+
+    .feedback-list-container h2 {
+        font-size: 22px;
+    }
+
+    .feedback-list-container li {
+        padding: 10px;
+    }
+
+    .feedback-list-container li form button {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Lands</title>
+    <link rel="stylesheet" href="Styles/Header-style.css">
+    <link rel="stylesheet" href="Styles/Footer-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="Styles/homepage-styles.css">
+	<link rel="stylesheet" href="Styles/Seller-registration-styles.css">
+
+    <!-- JavaScript code -->
+<script src="JS/registration.js"> </script>
+    
+</head>
+<body>
+
+  <!-- Header Starting -->
+
+  <header>
+    <div class="header-container">
+        <div class="logo">
+            <a href="index.html"><img src="images/Logo-transparent.png" alt="Land Sale Logo"></a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="all_lands.php">All Ads</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="contact.php">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </div>
+</header>
+
+<!-- Header Ends -->
+
+    <!-- Homepage -->
+
+    <main>
+
+    <div class="registration-form">
+    <h2>Seller Registration</h2>
+    <form action="register.php" method="post" onsubmit="return registration()">
+        
+        <label for="name">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+
+        <input type="hidden" name="role" value="seller">
+
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+        <label for="nic">NIC Number</label>
+        <input type="text" id="nic" name="nic" placeholder="Your NIC number" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Your email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" name="phone" placeholder="Your phone number" required>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Create a password" required>
+
+        <label for="confirm_password">Confirm Password</label>
+        <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm your password" required>
+
+        <input type="submit" value="Register">
+    </form>
+	</div>
+
+    </main>
+
+    <!-- Footer Starting -->
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <p>We are the leading platform for buying and selling lands. Our goal is to connect buyers and sellers with ease and transparency.</p>
+            </div>
+    
+            <div class="footer-section quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="seller-registration.html">Seller Registration</a></li>
+                    <li><a href="user_dashboard.php">User Dashboard</a></li>
+                    <li><a href="seller_dashboard.php">Seller Dashboard</a></li>
+                    <li><a href="Feedback.php">Feedback</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-section contact">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Land Street, Malabe</li>
+                    <li><i class="fas fa-phone"></i> +94 123 456 789</li>
+                    <li><i class="fas fa-envelope"></i> info@easylands.com</li>
+                </ul>
+            </div>
+    
+            <div class="footer-section social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>&copy; 2024 Easy Lands. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Footer ends -->
+
+</body>
+</html>
